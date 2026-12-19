@@ -1,6 +1,6 @@
 # Project 3 · Multi-objective graph partitioning using GNN and RL
 
-**Author** مصطفى أحمد عثمان  
+**Author** Mustafa othman  - SeifEldin ibrahim
 **Instructor** د. أحمد زكي بيومي  
 **Course** Graph Neural Networks + Reinforcement Learning  
 **Submission date** 20 December 2026
