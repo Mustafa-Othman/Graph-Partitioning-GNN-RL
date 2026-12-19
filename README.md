@@ -1,8 +1,11 @@
 # Project 3 · Multi-objective graph partitioning using GNN and RL
 
 **Author** Mustafa othman  - SeifEldin ibrahim
+
 **Instructor** د. أحمد زكي بيومي  
-**Course** Graph Neural Networks + Reinforcement Learning  
+
+**Course** Graph Neural Networks + Reinforcement Learning 
+
 **Submission date** 20 December 2026
 
 A GraphSAGE policy moves tasks between two machines. REINFORCE trains it to keep related tasks together while limiting the difference in load. The submitted checkpoints run on a CPU.
